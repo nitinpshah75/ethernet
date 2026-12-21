@@ -1,6 +1,0 @@
-<resources>
-    <string name="app_name">EtherBoot</string>
-    <string name="accessibility_service_description">Automatically turns on Ethernet tethering on Samsung Galaxy A14 after startup or when a USB-to-Ethernet adapter is connected.</string>
-    <string name="channel_name">Ethernet Monitor</string>
-    <string name="channel_description">Keeps Ethernet adapter detection active after reboot.</string>
-</resources>
