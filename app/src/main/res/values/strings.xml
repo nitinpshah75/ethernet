@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Galaxy Ethernet Auto-Tether</string>
+    <string name="accessibility_description">Detects the Samsung Ethernet tethering switch in Settings and attempts to enable it when an Ethernet adapter is connected.</string>
+</resources>
