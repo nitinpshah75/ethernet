@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- CDC Communication & Ethernet Control Model -->
+    <usb-device class="2" />
+    <!-- CDC Data -->
+    <usb-device class="10" />
+    <!-- Vendor-specific USB-to-Ethernet (Realtek / ASIX / SMSC) -->
+    <usb-device vendor-id="3034" /> <!-- Realtek RTL8152/RTL8153 -->
+    <usb-device vendor-id="2965" /> <!-- ASIX AX88179/AX88772 -->
+    <usb-device vendor-id="1060" /> <!-- SMSC LAN95xx -->
+    <usb-device vendor-id="1192" /> <!-- Microchip -->
+</resources>
